@@ -29,7 +29,7 @@ class HealthMonitor(Star):
     async def _handle_health(self, request: web.Request) -> web.Response:
         try:
             data = await request.json()
-            logger.info(f"HealthMonitor: 原始数据 -> {data}")
+            logger.debug("HealthMonitor: 收到健康数据")
             steps_raw = data.get("steps", 0)
             if isinstance(steps_raw, list):
                 steps = sum(float(x) for x in steps_raw if x)
@@ -68,7 +68,7 @@ class HealthMonitor(Star):
             }
             with open(self.data_file, "w", encoding="utf-8") as f:
                 json.dump(health, f, ensure_ascii=False, indent=2)
-            logger.info(f"HealthMonitor: 处理后数据 -> {health}")
+            logger.debug("HealthMonitor: 健康数据已保存")
             return web.json_response({"status": "ok", "msg": "数据已保存"})
         except Exception as e:
             logger.error(f"HealthMonitor: 处理数据失败 -> {e}")

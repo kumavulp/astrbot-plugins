@@ -2,3 +2,8 @@
 astrbot_plugin_health_monitor/health_data.json
 astrbot_plugin_health_monitor/health_raw.json
 
+# Local/private lorebook and runtime backups
+astrbot_plugin_kai_lorebook/lorebook.yaml
+astrbot_plugin_kai_lorebook/lorebook.yaml.*
+astrbot_plugin_health_monitor/health_data.json.*
+astrbot_plugin_health_monitor/health_raw.json.*
