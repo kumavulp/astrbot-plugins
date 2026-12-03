@@ -1,7 +1,7 @@
 name: astrbot_plugin_kai_proactive
 display_name: "Kai主动消息"
-desc: "模型驱动的自循环主动联系系统，不是系统命令模型发消息，是模型自己惦记着人"
-version: "1.4.1"
+desc: "独立决策、计划队列、保底、防插话与可编辑人格"
+version: "1.6.1"
 author: "sweetie & kai"
-repo: ""
-astrbot_version: ">=4.14"
+repo: "https://github.com/kumavulp/astrbot-plugins"
+astrbot_version: ">=4.28.1,<5"
